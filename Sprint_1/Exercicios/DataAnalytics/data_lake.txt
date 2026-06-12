@@ -1,0 +1,74 @@
+🏗️ Arquitetura Lambda
+
+------------------------------------------------------------
+
+    → Não está relacionada à AWS Lambda.
+    → Trata-se de um modelo de arquitetura para sistemas de Big Data, proposto por Nathan Marz.
+
+    🎯 Objetivo:
+        - Lidar com grandes volumes de dados em tempo real e em lote.
+        - Oferecer baixa latência e alta disponibilidade.
+
+    🔧 Camadas:
+
+        1. Batch Layer:
+            - Armazena todos os dados brutos.
+            - Gera visões pré-processadas.
+            - Utiliza processamento em lote (ex: Hadoop).
+
+        2. Speed Layer (ou Real-Time Layer):
+            - Processa dados em tempo real, enquanto a camada batch ainda não foi atualizada.
+            - Usa tecnologias como Apache Storm, Spark Streaming.
+
+        3. Serving Layer:
+            - Une os resultados das camadas batch e speed.
+            - Serve os dados processados para consultas.
+
+------------------------------------------------------------
+
+💧 Data Lake
+
+    → Local para armazenar todos os dados, independentemente de origem ou formato:
+        - Estruturado
+        - Semiestruturado
+        - Não estruturado
+
+    → Armazenamento dos dados em sua forma bruta, com pouco ou nenhum processamento inicial.
+
+    🧠 A estrutura dos dados só é descoberta no momento da leitura.
+    🔁 Uma das principais vantagens: **Flexibilidade**.
+
+------------------------------------------------------------
+
+📌 Atributos-Chave de um Data Lake:
+
+    ✔️ Repositório único e compartilhado de dados da organização.
+    ✔️ Aceita todos os tipos de dados (estruturados, semiestruturados e não estruturados).
+    ✔️ Baixo custo de armazenamento.
+    ✔️ Orquestração e agendamento de tarefas (jobs).
+    ✔️ Workflows e aplicativos para processamento e consumo dos dados.
+    ✔️ Suporte à segurança e proteção dos dados.
+    ✔️ Armazenamento e processamento desacoplados — mais performance e escalabilidade.
+
+------------------------------------------------------------
+
+🔄 Funções Básicas de um Data Lake:
+
+    1. Ingestão:
+        - Entrada dos dados no Data Lake (bancos, APIs, arquivos, etc.).
+
+    2. Armazenamento:
+        - Guarda os dados em formato original.
+
+    3. Processamento:
+        - Transformações, limpeza, preparação dos dados.
+
+    4. Consumo (Acesso):
+        - Dados acessados por usuários, aplicações ou ferramentas analíticas.
+
+    5. Gerenciamento:
+        - Controle de permissões, organização, versionamento, governança, catálogo de dados.
+
+    6. Monitoramento:
+        - Acompanhamento da ingestão, processamento e acesso.
+        - Identificação de falhas, gargalos, uso indevido.

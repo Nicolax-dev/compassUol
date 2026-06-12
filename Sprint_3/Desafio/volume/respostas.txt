@@ -1,0 +1,48 @@
+ 
+    |============================================================
+    |               ____ Pergunta Q1 ____
+    |   Artista que mais aparece na lista e 
+    |   a maior media de faturamento bruto (Actual Gross);
+    |____________________________________________________________
+    |                   Resultado Q1
+    |____________________________________________________________
+    |   O artista que mais aparece: ['Taylor Swift', 'Madonna']
+    |   Teve 4 aparições
+    |------------------------------------------------------------
+    |   A maior média faturamento foi de: $381,518,786.5
+    |============================================================
+     
+    |============================================================
+    |               ____ Pergunta Q2 ____
+    |   Das turnês que aconteceram dentro de 1 ano, qual a turne 
+    |   com a maior media de faturamento bruto (Avere gross)?
+    |____________________________________________________________
+    |             Resultado Q2
+    |____________________________________________________________
+    |    Artista: Beyoncé,
+    |    Ano de comeco: 2023,
+    |    Ano termino: 2023,
+    |    Faturramento bruto: $10,353,571.0
+    |============================================================
+     
+    |============================================================
+    |               ____ Pergunta Q3 ____
+    |   Quais são as 3 turnes que possuem o show (unitario) mais lucrativo ? 
+    |   Cite também o nome de cada artista e o valor por show. Utilize a coluna "Adjusted gross (in 2022 dollars)".
+    |   Caso necessário, crie uma coluna nova para essa conta.
+    |____________________________________________________________
+    |             Resultado Q3
+    |____________________________________________________________
+    |    Quais são as 3 turnes que possuem o show (unitario) mais lucrativo ?
+    |    resposta:
+    |                  The Eras Tour
+    |         Renaissance World Tour
+    |        Reputation Stadium Tour
+    |------------------------------------------------------------
+    |    Cite também o nome de cada artista e o valor por show.
+    |    resposta:
+    |    Taylor Swift - $13,928,571.4
+    |             Beyoncé - $10,353,571.4
+    |         Taylor Swift - $7,600,846.2
+    |============================================================
+    

@@ -1,0 +1,40 @@
+⚙️ Processos ETL e ELT
+
+------------------------------------------------------------
+
+🔄 ETL (Extract, Transform, Load):
+
+    → Um processo de ETL é uma técnica de processamento de dados definida em três etapas:
+        - Extract (Extrair)
+        - Transform (Transformar)
+        - Load (Carregar)
+
+    → Exemplo prático:
+        - Importar um arquivo .csv (arquivo texto separado por vírgulas) para um banco de dados.
+        - Converter os valores das colunas para tipos compatíveis com o banco de dados.
+        - Utilizar ferramentas como:
+            - SQL Server Integration Services (SSIS)
+            - Pentaho
+
+------------------------------------------------------------
+
+⚙️ ELT (Extract, Load, Transform):
+
+    → Um processo de ELT segue uma ordem diferente do ETL tradicional:
+        - Extract (Extrair)
+        - Load (Carregar)
+        - Transform (Transformar)
+
+    → Os dados são extraídos e carregados diretamente no repositório central (geralmente um Data Lake),
+        sem passar por transformações iniciais.
+
+    → As transformações ocorrem posteriormente, dentro do próprio repositório.
+
+    ✅ Benefícios do ELT:
+        - ⏱️ Tempo: Carregamento mais rápido, sem transformações prévias.
+        - 💰 Custo: Utiliza soluções como bancos NoSQL ou Data Lakes, que têm baixo custo.
+        - 🔄 Flexibilidade:
+            - Ideal para análises exploratórias (AD-HOC).
+            - Facilita o uso por pessoas com menor conhecimento técnico.
+            - Dados brutos estão sempre disponíveis.
+

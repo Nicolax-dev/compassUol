@@ -1,0 +1,75 @@
+📘 Modelagem Relacional
+
+A Modelagem Relacional é baseada na teoria de conjuntos (álgebra relacional) e visa organizar dados em tabelas (entidade/relação),
+onde cada tabela é um conjunto de linhas (tuplas) e cada tupla contém valores para atributos específicos.
+
+A principal característica desse modelo é que o usuário não precisa se preocupar com a localização ou forma de armazenamento dos dados;
+a preocupação está na estrutura lógica dos dados e nas relações entre eles.
+
+------------------------------------------------------------
+
+🔑 Conceitos principais:
+
+🧩 Entidade:
+    - Representação de uma coisa do mundo real, que pode ser tangível (como um produto) ou intangível (como um cliente).
+    - Exemplos: "Cliente", "Produto", "Contrato de Operação".
+
+📌 Atributo:
+    - Propriedades que descrevem a entidade. Podem ser:
+        - Descritivos (ex: Data de nascimento).
+        - Nominativos (ex: código do cliente).
+        - Referenciais (ex: referência a outra entidade).
+
+🔗 Relacionamento:
+    - Representa a conexão entre duas ou mais entidades, com base em regras de negócio.
+
+🔢 Cardinalidade:
+    - Define a quantidade de ocorrências no relacionamento.
+    - Exemplos: 1:1, 1:N, N:M.
+
+❓ Opcionalidade:
+    - Define se a participação de uma entidade em um relacionamento é obrigatória ou opcional.
+    - Tipos: opcional, contingente, mandatório.
+
+🛡️ Integridade:
+    - Conjunto de restrições impostas ao banco de dados para garantir a validade dos dados.
+
+    🔐 Integridade de domínio:
+        - Limita os tipos de dados que podem ser inseridos em um campo.
+
+    🔗 Integridade referencial:
+        - Garante que chaves estrangeiras se refiram a uma linha existente na tabela referenciada.
+
+    🆔 Chaves primárias e únicas:
+        - Identificadores únicos de registros na tabela.
+
+------------------------------------------------------------
+
+📏 Normalização:
+
+Processo de organizar os dados para evitar redundâncias e anomalias em operações de inserção, atualização e exclusão.
+
+    - 1ª Forma Normal (1NF):
+        → Elimina grupos repetitivos.
+        → Cada campo deve conter apenas um valor por vez.
+
+    - 2ª Forma Normal (2NF):
+        → Elimina dependências parciais em chaves compostas.
+
+    - 3ª Forma Normal (3NF):
+        → Elimina dependências transitivas entre atributos.
+
+------------------------------------------------------------
+
+📝 Documentação e Dicionarização:
+
+    - Os nomes das entidades, atributos e relacionamentos devem ser bem definidos, sem ambiguidade.
+    - Facilita a comunicação e entendimento entre os envolvidos no projeto.
+
+------------------------------------------------------------
+
+📌 Resumo:
+
+O modelo relacional organiza dados em tabelas inter-relacionadas, buscando uma estrutura lógica que represente as entidades
+e seus relacionamentos de forma eficaz, com foco na integridade dos dados e na eliminação de redundâncias.
+

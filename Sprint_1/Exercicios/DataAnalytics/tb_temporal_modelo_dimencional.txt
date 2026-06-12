@@ -1,0 +1,72 @@
+📅 TABELA TEMPORAL EM MODELO DIMENSIONAL
+---------------------------------------------
+
+📆 DIMENSÃO DATA
+
+Na modelagem dimensional, a dimensão data é uma tabela que fornece informações contextuais sobre as datas associadas a um conjunto de dados. 
+Ela é fundamental para análises temporais, como:
+
+🔍 Tendências ao longo do tempo  
+📊 Comparações entre períodos  
+📈 Sazonalidades  
+📆 Análises por período específico (ano, mês, dia)
+
+---------------------------------------------
+
+⚙️ COMO FUNCIONA
+
+Diferente de outras dimensões, a dimensão data pode ser referenciada várias vezes por uma tabela fato.  
+Ou seja, **não aparece apenas como "id_dimData"**, mas sim por várias colunas que representam diferentes eventos no tempo, como:
+
+🛒 data_venda  
+🎬 data_lancamento  
+📦 data_entrega  
+💳 data_pagamento
+
+Cada uma dessas datas representa um papel específico na análise, mas todas apontam para **a mesma tabela física de dimensão de data**.
+
+🔁 Isso torna a dimensão data **única e reutilizável**, compartilhada por diferentes colunas com significados temporais distintos.
+
+---------------------------------------------
+
+🧾 EXEMPLO
+
+Considere um modelo dimensional de uma loja de varejo.  
+A tabela fato de vendas pode conter os seguintes campos de data:
+
+📅 data_pedido  
+🚚 data_remessa  
+📭 data_entrega  
+
+Todas essas colunas referenciam a **dimensão data**, que possui atributos como:
+
+📌 data (formato YYYY-MM-DD)  
+📅 ano  
+📆 trimestre  
+📅 mês  
+📅 dia da semana  
+🗓️ nome do mês  
+🎉 se é feriado  
+...e outros!
+
+Esses atributos permitem:
+
+🔎 Filtros por período  
+📉 Comparações históricas  
+📅 Agrupamentos por mês, ano, trimestre  
+📈 Análises avançadas baseadas em tempo
+
+---------------------------------------------
+
+💡 DICA
+
+Uma boa prática é **pré-preencher a dimensão data** com datas que abrangem um intervalo de tempo útil (ex: de 2000 a 2050).  
+Isso garante que **todas as datas possíveis no sistema tenham correspondência na dimensão**, evitando falhas nas análises.
+
+---------------------------------------------
+
+📌 RESUMO
+
+A dimensão data é um dos pilares do modelo dimensional, oferecendo uma forma flexível, reutilizável e rica em contexto para análises baseadas em tempo.  
+Utilizá-la corretamente amplia a capacidade analítica do seu data warehouse.
+

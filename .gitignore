@@ -1,0 +1,23 @@
+.env
+.venv
+recomendacao.md
+venv/
+
+Estudo_certificacao/
+
+RESUMO DEFINITIVO AWS 8.pdf
+
+Sprint_1/anotacao.txt 
+Sprint_1/BD_utilizados/
+
+Sprint_5/Desafio/Data
+Sprint_5/Desafio/etapa_2/lambda_layer/
+
+Sprint_6/Exercicios/secao-2_exercicio/parte_1_geracao-dados/nomes_aleatorios.txt
+Sprint_6/Exercicios/secao-3_aws/data/
+Sprint_6/Desafio/requirements.txt
+Sprint_6/Desafio/cod_python/testes/
+
+Sprint_7/Desafio/cod_py/testes/artifacts/
+Sprint_7/Desafio/data/
+Sprint_7/Desafio/cod_py/testes/teste5.py

@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+
+  etapa_1:
+    build:
+      context: ./etapa_1
+    image: n1colaxx/img-etl:1.0
+    volumes:
+      - ./volume:/volume  # volume compartilhado
+    working_dir: /app
+    command: python etl.py
+
+  etapa_2:
+    build:
+      context: ./etapa_2
+    image: n1colaxx/img-job:1.0
+    volumes:
+      - ./volume:/volume  # mesmo volume, compartilhar dados entre containers
+    working_dir: /app
+    command: python job.py
+    depends_on:
+      - etapa_1

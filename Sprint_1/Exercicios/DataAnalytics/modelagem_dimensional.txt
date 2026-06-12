@@ -1,0 +1,113 @@
+
+
+
+📊 Modelagem Dimensional
+
+    Objetivo:
+        Facilitar a análise de grandes volumes de dados, especialmente em sistemas de Data Warehouse.
+
+    Usada para:
+        Suporte a ferramentas de análise, como OLAP (Online Analytical Processing).
+
+    OLAP:
+        Permite analisar dados sob múltiplas perspectivas (ex: tempo, produto, região),
+        usando os chamados cubos OLAP.
+
+    Foco:
+        Estruturar dados para que usuários de negócio entendam e consultem de forma simples e rápida.
+
+    Características principais:
+        - Suporte a grande volume de acesso por consultas.
+        - Otimizada para recuperação e análise de dados (não voltado para transações).
+
+    ------------------------------------------------------------
+
+    🧩 Elementos da Modelagem Dimensional
+
+    1. Fatos
+        - Representam os eventos medidos ou registrados (ex: vendas, transações).
+        - Contêm valores quantitativos (métricas) que serão analisados.
+
+    2. Dimensões
+        - São os contextos ou perspectivas de análise dos fatos.
+        - Exemplos: Tempo, Produto, Cliente, Região.
+        - Permitem o "fatiamento e cruzamento" dos dados em análises OLAP.
+
+    3. Métricas
+        - São os valores numéricos que queremos analisar.
+        - Exemplos: quantidade vendida, valor total.
+        - Normalmente armazenadas na tabela fato.
+
+    ------------------------------------------------------------
+
+    ⚙️ Operações OLAP
+
+    1. Dice (dividir ou picar)
+        - Filtra dados em múltiplas dimensões simultaneamente.
+        - Exemplo: selecionar vendas de um produto específico em duas regiões diferentes, durante um trimestre.
+
+    2. Drill-Down / Roll-Up (aumentar/diminuir o foco)
+        - Drill-Down: aprofunda o nível de detalhe da análise.
+          Ex: visualizar vendas por dia, em vez de por mês.
+        - Roll-Up: reduz o nível de detalhe.
+          Ex: agrupar as vendas por trimestre em vez de mês.
+
+    3. Pivot (fazer o pivô)
+        - Reorganiza os dados, trocando linhas por colunas ou vice-versa.
+        - Permite mudar a perspectiva da análise.
+        - Exemplo: analisar vendas por produto em linhas e por região em colunas → inverter.
+
+    ------------------------------------------------------------
+
+    🧱 Representação de Dados - Modelos Dimensional
+
+    📌 Star Schema (Esquema Estrela)
+        - Tabela fato central conectada diretamente com tabelas dimensão.
+        - Simples, de fácil compreensão.
+        - Boa performance para consultas.
+        - Desnormalizado.
+
+    📌 Snowflake Schema (Esquema Floco de Neve)
+        - Extensão do Star Schema com dimensões normalizadas (divididas em subdimensões).
+        - Menor redundância de dados.
+        - Mais complexo, consultas podem ser mais lentas.
+
+    ------------------------------------------------------------
+
+    🛠️ Técnicas de Modelagem Dimensional
+
+    1. Identificar os processos de negócio relevantes.
+    2. Declarar a granularidade (nível de detalhe dos dados).
+    3. Definir as tabelas fato.
+    4. Definir as dimensões relacionadas.
+    5. Determinar os atributos de cada dimensão.
+    6. Escolher o tipo de esquema (Star ou Snowflake).
+    7. Validar com usuários de negócio para garantir entendimento.
+
+    ------------------------------------------------------------
+
+    🔁 Do Relacional para o Dimensional
+
+    🧮 Modelo Relacional:
+        - Normalizado (evita redundância).
+        - Voltado para transações (OLTP).
+        - Muitos relacionamentos, foco em integridade dos dados.
+
+    🧩 Modelo Dimensional:
+        - Desnormalizado (mais redundância, mas mais simples).
+        - Voltado para análise (OLAP).
+        - Menos relacionamentos, mais performance e usabilidade.
+        - Exemplo típico: 
+            Transformar um banco relacional de pedidos em um esquema estrela com:
+            → Tabela fato: FAT_PEDIDO
+            → Tabelas dimensão: DIM_CLIENTE, DIM_PRODUTO, DIM_TEMPO, DIM_VENDEDOR
+
+
+
+
+
+Granularidade:
+    Em um modelo Dimensional a granularidade representa o que cada fato pode nos dizer. Para melhor compreenção vamos recorrer á 
+        forma como sistemas transacionais armazenam os dados durante a execução dos processos de negócio.
+    Sistema transacional (Online Transaction Processing - OLTP) é todo aquele que da suporte á execução dos 
+        processos de negócio, registrando todo o detalhamento necessário a sua correta consecução (normalmente utilizando )
